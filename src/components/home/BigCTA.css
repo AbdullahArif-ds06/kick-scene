@@ -1,0 +1,15 @@
+.cta { position: relative; overflow: hidden; background: var(--black); color: var(--off-white); padding: clamp(96px, 14vw, 180px) 0; }
+.cta__bg { position: absolute; inset: 0; }
+.cta__bg .smart-img.is-loaded { opacity: 0.45; }
+.cta__overlay {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(17, 17, 17, 0.95) 20%, rgba(17, 17, 17, 0.45)),
+    radial-gradient(circle at 85% 80%, rgba(255, 90, 31, 0.35), transparent 50%);
+}
+.cta__inner { position: relative; }
+.cta__title { font-size: clamp(50px, 9vw, 132px); line-height: 0.9; max-width: 1000px; }
+.cta__outline { color: transparent; -webkit-text-stroke: 1.5px var(--off-white); }
+.cta__row { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line-dark); }
+.cta__text { font-size: clamp(18px, 2vw, 24px); font-weight: 600; color: var(--off-white); }
+@media (max-width: 520px) { .cta__row .btn { width: 100%; } }

@@ -1,0 +1,37 @@
+.pcard {
+  background: var(--white); border-radius: var(--radius-lg); overflow: hidden;
+  border: 1px solid var(--line); display: flex; flex-direction: column; height: 100%;
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.pcard:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -30px rgba(17, 17, 17, 0.35); }
+
+.pcard__media { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #ebe8e1; }
+.pcard__media .smart-img { transition: transform 0.9s var(--ease), opacity 0.6s; }
+.pcard:hover .pcard__media .smart-img { transform: scale(1.08) rotate(-2deg); }
+.pcard__tag {
+  position: absolute; top: 14px; left: 14px; padding: 6px 12px; border-radius: 999px;
+  background: var(--black); color: var(--off-white); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.pcard__cond {
+  position: absolute; top: 14px; right: 14px; min-width: 54px; padding: 6px 10px; border-radius: 999px;
+  background: var(--orange); color: var(--white); font-weight: 800; font-size: 14px; text-align: center;
+}
+.pcard__cond small { font-weight: 600; opacity: 0.85; font-size: 11px; }
+
+.pcard__body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.pcard__brand { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange-dark); }
+.pcard__name { font-size: 19px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.pcard__meta { display: flex; align-items: center; gap: 14px; margin-top: 6px; }
+.pcard__size { font-size: 13px; font-weight: 700; padding: 5px 10px; border: 1.5px solid var(--black); border-radius: var(--radius-sm); }
+.pcard__bar { flex: 1; height: 5px; background: #e7e4dc; border-radius: 99px; overflow: hidden; }
+.pcard__bar span { display: block; height: 100%; background: var(--black); border-radius: inherit; }
+
+.pcard__foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 18px; border-top: 1px dashed var(--line); }
+.pcard__price { font-size: 26px; }
+.pcard__btn {
+  padding: 11px 16px; border-radius: 999px; background: var(--black); color: var(--off-white);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: background 0.3s, transform 0.2s;
+}
+.pcard__btn:hover { background: var(--orange); }
+.pcard__btn:active { transform: scale(0.96); }

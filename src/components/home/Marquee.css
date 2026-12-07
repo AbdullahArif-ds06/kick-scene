@@ -1,0 +1,5 @@
+.marquee { background: var(--black); color: var(--off-white); overflow: hidden; padding: 20px 0; transform: rotate(-1.2deg) scale(1.02); margin: -12px 0 0; position: relative; z-index: 2; }
+.marquee__track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+.marquee__item { display: inline-flex; align-items: center; gap: 32px; padding-right: 32px; font-size: clamp(24px, 3vw, 38px); white-space: nowrap; }
+.marquee__star { font-style: normal; color: var(--orange); font-size: 0.7em; }
+@keyframes marquee { to { transform: translateX(-50%); } }

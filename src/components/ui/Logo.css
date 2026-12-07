@@ -1,0 +1,18 @@
+.logo {
+  display: inline-flex; align-items: center; gap: 0.18em;
+  font-family: var(--font-display); text-transform: uppercase; line-height: 1;
+  font-size: 26px; letter-spacing: 0.02em; color: var(--logo-ink, var(--black));
+  transition: color 0.3s;
+}
+.logo--lg { font-size: clamp(40px, 6vw, 64px); }
+.logo__kick { transform: skewX(-8deg); display: inline-block; }
+.logo__slash {
+  width: 0.2em; height: 0.95em; background: var(--orange);
+  transform: skewX(-20deg); display: inline-block;
+}
+.logo__scene {
+  display: inline-block; transform: skewX(-8deg);
+  color: transparent; -webkit-text-stroke: 1.3px var(--logo-ink, var(--black));
+}
+.logo:hover .logo__slash { animation: slash 0.5s var(--ease); }
+@keyframes slash { 50% { transform: skewX(-20deg) scaleY(1.25); } }

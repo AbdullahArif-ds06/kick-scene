@@ -1,0 +1,38 @@
+.mission { background: var(--white); }
+.mission__top { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: end; margin-bottom: clamp(40px, 6vw, 64px); }
+.mission__title { font-size: clamp(46px, 7vw, 100px); line-height: 0.92; }
+.mission__outline { color: transparent; -webkit-text-stroke: 1.6px var(--black); }
+.mission__text { font-size: clamp(16px, 1.5vw, 19px); color: var(--grey); }
+
+/* bento grid: tall photo on the left, 4 tiles on the right */
+.mission__grid { display: grid; grid-template-columns: 1.15fr 1fr 1fr; grid-template-rows: auto auto; gap: 16px; }
+.mission__photo { grid-row: span 2; position: relative; min-height: 420px; border-radius: var(--radius-lg); overflow: hidden; background: var(--charcoal); }
+.mission__photo .smart-img { position: absolute; inset: 0; }
+.mission__stamp {
+  position: absolute; left: 20px; bottom: 20px; padding: 16px 20px; border-radius: var(--radius);
+  background: var(--off-white); color: var(--black); font-size: 44px; line-height: 1; display: grid; gap: 6px;
+}
+.mission__stamp small { font-family: var(--font-body); font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey); }
+
+.mission__card {
+  padding: 28px 24px; border-radius: var(--radius-lg); background: var(--off-white); border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 10px; min-height: 220px;
+  transition: transform 0.5s var(--ease), background 0.4s, color 0.4s, opacity 0.8s var(--ease);
+}
+.mission__card p { color: var(--grey); transition: color 0.4s; }
+.mission__icon { width: 34px; height: 34px; color: var(--orange); margin-bottom: auto; transition: color 0.4s, transform 0.5s var(--ease); }
+.mission__card-title { font-family: var(--font-display); font-weight: 400; font-size: 26px; text-transform: uppercase; line-height: 1; margin-top: 28px; }
+.mission__card.is-visible:hover, .mission__card--hot { background: var(--black); color: var(--off-white); }
+.mission__card.is-visible:hover p, .mission__card--hot p { color: var(--grey-light); }
+.mission__card.is-visible:hover { transform: translateY(-6px); }
+.mission__card.is-visible:hover .mission__icon { transform: rotate(-10deg) scale(1.1); }
+
+@media (max-width: 960px) {
+  .mission__top { grid-template-columns: 1fr; }
+  .mission__grid { grid-template-columns: 1fr 1fr; }
+  .mission__photo { grid-column: 1 / -1; grid-row: auto; min-height: 320px; }
+}
+@media (max-width: 520px) {
+  .mission__grid { grid-template-columns: 1fr; }
+  .mission__card { min-height: 0; }
+}

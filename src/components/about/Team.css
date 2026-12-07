@@ -1,0 +1,46 @@
+.team { position: relative; overflow: hidden; background: var(--black); color: var(--off-white); }
+.team__bg-word {
+  position: absolute; left: 50%; top: 40px; transform: translateX(-50%); white-space: nowrap; pointer-events: none;
+  font-size: clamp(120px, 22vw, 320px); line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(245, 243, 238, 0.06);
+}
+.team .container { position: relative; }
+.team__head { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: end; margin-bottom: clamp(48px, 6vw, 72px); }
+.team__title { font-size: clamp(46px, 7vw, 100px); line-height: 0.92; }
+.team__text { color: var(--grey-light); font-size: clamp(16px, 1.5vw, 19px); }
+
+/* staggered campaign grid: every second card sits lower */
+.team__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: start; }
+.team__cell:nth-child(even) { margin-top: 56px; }
+
+.tcard__photo { position: relative; aspect-ratio: 3 / 4; border-radius: var(--radius-lg); overflow: hidden; background: var(--charcoal); }
+.tcard__photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); transition: filter 0.6s, transform 0.8s var(--ease); }
+.tcard:hover .tcard__photo img { filter: none; transform: scale(1.05); }
+.tcard__placeholder {
+  position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 18px;
+  background:
+    repeating-linear-gradient(-20deg, transparent 0 22px, rgba(255, 90, 31, 0.07) 22px 26px),
+    linear-gradient(160deg, #2c2c2c, #181818);
+  transition: background 0.5s;
+}
+.tcard__ph-num { align-self: flex-end; font-size: clamp(80px, 9vw, 130px); line-height: 0.8; color: transparent; -webkit-text-stroke: 1.5px rgba(245, 243, 238, 0.35); transition: -webkit-text-stroke-color 0.4s, color 0.4s; }
+.tcard:hover .tcard__ph-num { color: var(--orange); -webkit-text-stroke-color: var(--orange); }
+.tcard__ph-label { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey-light); }
+.tcard__index {
+  position: absolute; left: 14px; top: 14px; padding: 6px 10px; border-radius: 999px;
+  background: var(--off-white); color: var(--black); font-size: 11px; font-weight: 800; letter-spacing: 0.12em;
+}
+.tcard__body { padding: 20px 4px 0; }
+.tcard__role { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); }
+.tcard__name { font-size: 32px; margin: 8px 0 10px; transition: color 0.3s; }
+.tcard:hover .tcard__name { color: var(--orange); }
+.tcard__intro { color: var(--grey-light); font-size: 15px; }
+
+@media (max-width: 1024px) {
+  .team__grid { grid-template-columns: repeat(2, 1fr); gap: 28px 18px; }
+}
+@media (max-width: 760px) { .team__head { grid-template-columns: 1fr; } }
+@media (max-width: 480px) {
+  .team__grid { grid-template-columns: 1fr; }
+  .team__cell:nth-child(even) { margin-top: 0; }
+  .tcard__photo { aspect-ratio: 4 / 3; }
+}

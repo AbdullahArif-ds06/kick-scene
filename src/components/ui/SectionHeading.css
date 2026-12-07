@@ -1,0 +1,13 @@
+.sec-head { max-width: 760px; margin-bottom: clamp(40px, 6vw, 64px); }
+.sec-head--center { margin-inline: auto; text-align: center; }
+.sec-head__eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange);
+  margin-bottom: 18px;
+}
+.sec-head__eyebrow::before { content: ''; width: 28px; height: 2px; background: currentColor; }
+.sec-head__title { font-size: clamp(42px, 7vw, 88px); line-height: 0.95; }
+.sec-head__sub { margin-top: 20px; font-size: clamp(16px, 1.6vw, 19px); color: var(--grey); max-width: 560px; }
+.sec-head--center .sec-head__sub { margin-inline: auto; }
+.sec-head--light { color: var(--off-white); }
+.sec-head--light .sec-head__sub { color: var(--grey-light); }

@@ -1,0 +1,8 @@
+.featured__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.featured__headcta { margin-bottom: clamp(40px, 6vw, 64px); }
+.featured__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.4vw, 28px); }
+@media (max-width: 1024px) { .featured__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) {
+  .featured__grid { grid-template-columns: 1fr; }
+  .featured__headcta { margin-top: -24px; }
+}
